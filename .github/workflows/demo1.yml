@@ -1,0 +1,11 @@
+name: Hello World Workflow
+'on': null
+push: null
+branches:
+  - main
+jobs: null
+say-hello: null
+runs-on: ubuntu-latest
+steps: null
+uses: actions/checkout@v3
+run: echo "Hello World"
